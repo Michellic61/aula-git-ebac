@@ -1,12 +1,13 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+- Primeiro Nome: Michele Mendes de Carvalho
+- Profissão: Profissional de Tecnologia / Estudante de Engenharia de Qualidade de Software
+- Cidade: Belo Horizonte - MG
+- O que faz nas horas vagas: Gosto de estudar novidades da área de tecnologia, ler e aproveitar momentos de descanso com a minha filha.
+- Feedback sobre o curso Qualidade de Software: Curso muito bem estruturado, com exercícios práticos ao final de cada módulo que ajudam a aplicar os conceitos de QA no dia a dia.
+- Feedback sobre a plataforma de estudo da EBAC: Simples de navegar, bem dividida por módulos e prática para enviar as tarefas.
 
-Obrigado!!!
+Obrigada!
+
 
 
